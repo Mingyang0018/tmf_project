@@ -1,4 +1,4 @@
-# TMF Project: Text Classification End-to-End00
+# TMF Project: Text Classification End-to-End0
 
 This repository is a complete NLP text classification project for classroom defense, covering:
 
