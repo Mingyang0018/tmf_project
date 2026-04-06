@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>欢迎来到投满分项目</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <main class="hero">
+    <div class="card">
+      <div class="logo">投满分</div>
+      <h1>欢迎来到投满分项目</h1>
+      <p class="lead">一个轻量、漂亮、响应式的演示页面 —— 由 Flask 提供服务。</p>
+      <div class="actions">
+        <a class="btn primary" href="/">首页</a>
+        <a class="btn ghost" href="/a.jpg" target="_blank">查看示例图片</a>
+      </div>
+    </div>
+    <footer class="footer">© <span id="year"></span> 投满分项目</footer>
+  </main>
+
+  <script>
+    // 简单脚本：填充年份，优雅的交互可以在这里拓展
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
